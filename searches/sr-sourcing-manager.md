@@ -66,3 +66,4 @@ cindyrkeller@gmail.com with subject "Job Search Results - [today's date]"
 - **Narrow by function:** Focus on contract management roles only
 - **Recent only:** Add "posted in the last 7 days" to the prompt
 - **Interim/Fractional:** Search specifically for fractional or interim procurement leadership roles
+- **Global search:** Use sr-sourcing-manager-global-prompt.txt instead
